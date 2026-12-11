@@ -1,0 +1,20 @@
+{
+  "name": "geckordp",
+  "package": "geckordp",
+  "version": "1.0.0",
+  "title": "مكتبة geckordp للغة APL",
+  "description": "مكتبة geckordp للغة APL. كلمات عربية للغة APL تلف حزمة geckordp.",
+  "entry": "geckordp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "geckordp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "geckordp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-geckordp"
+}
